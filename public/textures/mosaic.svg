@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <filter id="mosaicNoise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.9
+                                           0 0 0 0 0.8
+                                           0 0 0 0 0.5
+                                           0 0 0 0.2 0"/>
+    </filter>
+  </defs>
+  <rect width="300" height="300" fill="#D4B896"/>
+  <rect width="300" height="300" filter="url(#mosaicNoise)" opacity="0.3"/>
+  <g stroke="#8B7355" stroke-width="3" opacity="0.6">
+    <line x1="0" y1="60" x2="300" y2="60"/>
+    <line x1="0" y1="120" x2="300" y2="120"/>
+    <line x1="0" y1="180" x2="300" y2="180"/>
+    <line x1="0" y1="240" x2="300" y2="240"/>
+    <line x1="60" y1="0" x2="60" y2="300"/>
+    <line x1="120" y1="0" x2="120" y2="300"/>
+    <line x1="180" y1="0" x2="180" y2="300"/>
+    <line x1="240" y1="0" x2="240" y2="300"/>
+  </g>
+  <g>
+    <rect x="5" y="5" width="50" height="50" fill="#C9A876" opacity="0.7"/>
+    <rect x="65" y="5" width="50" height="50" fill="#B8956E" opacity="0.8"/>
+    <rect x="125" y="5" width="50" height="50" fill="#D4B896" opacity="0.6"/>
+    <rect x="185" y="5" width="50" height="50" fill="#BF9F78" opacity="0.75"/>
+    <rect x="245" y="5" width="50" height="50" fill="#A8896A" opacity="0.85"/>
+    <rect x="5" y="65" width="50" height="50" fill="#B8956E" opacity="0.8"/>
+    <rect x="65" y="65" width="50" height="50" fill="#C9A876" opacity="0.7"/>
+    <rect x="125" y="65" width="50" height="50" fill="#A8896A" opacity="0.85"/>
+    <rect x="185" y="65" width="50" height="50" fill="#D4B896" opacity="0.6"/>
+    <rect x="245" y="65" width="50" height="50" fill="#BF9F78" opacity="0.75"/>
+    <rect x="5" y="125" width="50" height="50" fill="#D4B896" opacity="0.65"/>
+    <rect x="65" y="125" width="50" height="50" fill="#A8896A" opacity="0.8"/>
+    <rect x="125" y="125" width="50" height="50" fill="#C9A876" opacity="0.7"/>
+    <rect x="185" y="125" width="50" height="50" fill="#B8956E" opacity="0.75"/>
+    <rect x="245" y="125" width="50" height="50" fill="#BF9F78" opacity="0.85"/>
+    <rect x="5" y="185" width="50" height="50" fill="#BF9F78" opacity="0.75"/>
+    <rect x="65" y="185" width="50" height="50" fill="#D4B896" opacity="0.65"/>
+    <rect x="125" y="185" width="50" height="50" fill="#B8956E" opacity="0.8"/>
+    <rect x="185" y="185" width="50" height="50" fill="#C9A876" opacity="0.7"/>
+    <rect x="245" y="185" width="50" height="50" fill="#A8896A" opacity="0.85"/>
+    <rect x="5" y="245" width="50" height="50" fill="#A8896A" opacity="0.85"/>
+    <rect x="65" y="245" width="50" height="50" fill="#BF9F78" opacity="0.75"/>
+    <rect x="125" y="245" width="50" height="50" fill="#D4B896" opacity="0.6"/>
+    <rect x="185" y="245" width="50" height="50" fill="#B8956E" opacity="0.8"/>
+    <rect x="245" y="245" width="50" height="50" fill="#C9A876" opacity="0.7"/>
+  </g>
+  <g opacity="0.15" stroke="#FFFFFF" stroke-width="1" fill="none">
+    <path d="M30,25 Q35,35 28,45 T32,55"/>
+    <path d="M90,30 Q95,40 88,50 T92,60"/>
+    <path d="M150,25 Q155,35 148,45 T152,55"/>
+    <path d="M210,30 Q215,40 208,50 T212,60"/>
+    <path d="M270,25 Q275,35 268,45 T272,55"/>
+  </g>
+</svg>

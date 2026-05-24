@@ -1,0 +1,13 @@
+{
+  "name": "floor-tile-simulator",
+  "version": "1.0.0",
+  "description": "Three.js 地面铺砖模拟器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

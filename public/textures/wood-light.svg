@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="1200" viewBox="0 0 200 1200">
+  <defs>
+    <filter id="woodNoise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.06" numOctaves="5" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.82
+                                           0 0 0 0 0.7
+                                           0 0 0 0 0.55
+                                           0 0 0 0.25 0"/>
+    </filter>
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A87C"/>
+      <stop offset="25%" stop-color="#D4B896"/>
+      <stop offset="50%" stop-color="#C8A87C"/>
+      <stop offset="75%" stop-color="#B89868"/>
+      <stop offset="100%" stop-color="#C8A87C"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="1200" fill="url(#woodGrad)"/>
+  <rect width="200" height="1200" filter="url(#woodNoise)" opacity="0.6"/>
+  <g opacity="0.3" fill="#9B7B4B">
+    <ellipse cx="30" cy="100" rx="3" ry="8"/>
+    <ellipse cx="60" cy="350" rx="2" ry="6"/>
+    <ellipse cx="45" cy="600" rx="3" ry="7"/>
+    <ellipse cx="75" cy="850" rx="2" ry="5"/>
+    <ellipse cx="35" cy="1050" rx="3" ry="6"/>
+    <ellipse cx="120" cy="200" rx="2" ry="5"/>
+    <ellipse cx="150" cy="500" rx="3" ry="7"/>
+    <ellipse cx="135" cy="750" rx="2" ry="6"/>
+    <ellipse cx="160" cy="950" rx="3" ry="7"/>
+    <ellipse cx="140" cy="1100" rx="2" ry="5"/>
+  </g>
+  <g opacity="0.25" stroke="#A07B4B" stroke-width="1" fill="none">
+    <path d="M0,50 Q50,55 100,48 T200,52"/>
+    <path d="M0,200 Q60,208 120,195 T200,205"/>
+    <path d="M0,400 Q70,410 130,395 T200,408"/>
+    <path d="M0,550 Q55,560 110,545 T200,555"/>
+    <path d="M0,700 Q65,708 125,695 T200,705"/>
+    <path d="M0,900 Q75,910 135,895 T200,908"/>
+    <path d="M0,1050 Q55,1058 115,1045 T200,1055"/>
+  </g>
+  <rect width="200" height="1200" fill="none" stroke="#7A5B3B" stroke-width="3" opacity="0.4"/>
+</svg>
